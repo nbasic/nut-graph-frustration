@@ -3,6 +3,19 @@
 > [!NOTE]  
 > If you are using this software or data, cite the paper XX.
 
+## Bipartite edge frustration of nuts among cubic polyhedra
+
+| n  | Cubic polyhedra   | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
+| -: | ---------: | --------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: | -------: |
+| 12 |       14   |            2   |          1  |             1 |              |            |           |          |          |          |
+| 18 |     1249   |          285   |         24  |            95  |          157 |         9 |           |          |          |          |
+| 24 |   339722   |       62043   |        848 |            5665 |         29354 |      22042  |    4114  |     20  |          |          |
+| 26 |  2406841   |            4   |             |                |              |         1   |         2 |        1 |          |          |
+| 28 |  17490241   |         316   |             |                |         6  |       73  |      190 |      47  |          |          |
+| 30 |  129664753   |    16892864   |         ??  |                |              |            |           |          |          |          |
+| 32 |  977526957   |       3676   |             |                |         57  |       459 |       1305  |    1430 |     417 |       8 |
+| 34 |  7475907149  |     447790   |          ??  |                |              |            |           |          |          |          |
+
 ## Bipartite edge frustration of chemical graphs
 
 | n  | Chemical   | $\varphi = 0$ | $\varphi = 1$ | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |
