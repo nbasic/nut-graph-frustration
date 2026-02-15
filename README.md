@@ -7,8 +7,8 @@
 
 | n  | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
 | -: | ---------: | ------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: |
-|  7 |          3 | [2](data/general-nut-graphs/general07.g6.bef2) |   | [1](data/general-nut-graphs/general07.g6.bef2) |   |
-|  8 |         13 |   |    |   |   |
+|  7 |          3 | [2](data/general-nut-graphs/general07.g6.bef2) |   | [1](data/general-nut-graphs/general07.g6.bef4) |   |
+|  8 |         13 | [1](data/general-nut-graphs/general08.g6.bef2)  |    | [9](data/general-nut-graphs/general08.g6.bef4)  |   |  [3](data/general-nut-graphs/general08.g6.bef6) |
 |  9 |        560 |
 | 10 |      12551 |
 | 11 |    2060490 |
