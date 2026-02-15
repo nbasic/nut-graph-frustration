@@ -3,6 +3,19 @@
 > [!NOTE]  
 > If you are using this software or data, cite the paper XX.
 
+## Bipartite edge frustration of general nut graphs
+
+| n  | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
+| -: | ---------: | ------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: |
+|  7 |          3 | [2](data/general-nut-graphs/general07.g6.bef2) |   | [1](data/general-nut-graphs/general07.g6.bef2) |   |
+|  8 |         13 |   |    |   |   |
+|  9 |        560 |
+| 10 |      12551 |
+| 11 |    2060490 |
+| 12 |  208147869 |
+
+
+
 ## Bipartite edge frustration of nuts among cubic polyhedra
 
 | n  | Cubic polyhedra   | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
