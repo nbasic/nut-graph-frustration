@@ -14,6 +14,23 @@
 | 11 |    2060490 |
 | 12 |  208147869 |
 
+## Bipartite edge frustration of chemical nut graphs
+
+| n  | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
+| -: | ---------: | ------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: |
+|  9 |          1 |             1 | 
+| 11 |          8 |             8 |
+| 12 |          9 |             4 |         5    |
+| 13 |         27 |
+| 14 |         23 |
+| 15 |        414 |
+| 16 |        389 |
+| 17 |       7941 |
+| 18 |       8009 |
+| 19 |      67970 |
+| 20 |      51837 |
+| 21 |    1326529 |
+| 22 |    1372438 |
 
 
 ## Bipartite edge frustration of nuts among cubic polyhedra
