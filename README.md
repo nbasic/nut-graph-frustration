@@ -5,11 +5,11 @@
 
 ## Bipartite edge frustration of general nut graphs
 
-| n  | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
-| -: | ---------: | ------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: |
-|  7 |          3 | [2](data/general-nut-graphs/general07.g6.bef2) |   | [1](data/general-nut-graphs/general07.g6.bef4) |   |
-|  8 |         13 | [1](data/general-nut-graphs/general08.g6.bef2)  |    | [9](data/general-nut-graphs/general08.g6.bef4)  |   |  [3](data/general-nut-graphs/general08.g6.bef6) |
-|  9 |        560 |
+| n  | Nut graphs | $\varphi = 2$                                   | $\varphi = 3$                                   | $\varphi = 4$                                    | $\varphi = 5$                                    | $\varphi = 6$                                   | $\varphi = 7$                                   | $\varphi = 8$                                   | $\varphi = 9$                                  |
+| -: | ---------: | ----------------------------------------------: | ----------------------------------------------: | -----------------------------------------------: | -----------------------------------------------: | ----------------------------------------------: | ----------------------------------------------: | ----------------------------------------------: | ---------------------------------------------: |
+|  7 |          3 |  [2](data/general-nut-graphs/general07.g6.bef2) |                                                 |   [1](data/general-nut-graphs/general07.g6.bef4) |                                                  |                                                 |                                                 |                                                 |                                                |
+|  8 |         13 |  [1](data/general-nut-graphs/general08.g6.bef2) |                                                 |   [9](data/general-nut-graphs/general08.g6.bef4) |                                                  |  [3](data/general-nut-graphs/general08.g6.bef6) |                                                 |                                                 |                                                |
+|  9 |        560 | [41](data/general-nut-graphs/general09.g6.bef2) | [80](data/general-nut-graphs/general09.g6.bef3) | [180](data/general-nut-graphs/general09.g6.bef4) | [122](data/general-nut-graphs/general09.g6.bef5) | [96](data/general-nut-graphs/general09.g6.bef6) | [25](data/general-nut-graphs/general09.g6.bef7) | [15](data/general-nut-graphs/general09.g6.bef8) | [1](data/general-nut-graphs/general09.g6.bef9) |              
 | 10 |      12551 |
 | 11 |    2060490 |
 | 12 |  208147869 |
