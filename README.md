@@ -3,6 +3,36 @@
 > [!NOTE]  
 > If you are using this software or data, cite the paper XX.
 
+## Bipartite edge frustration of general nut graphs
+
+| n  | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
+| -: | ---------: | ------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: |
+|  7 |          3 | [2](data/general-nut-graphs/general07.g6.bef2) |   | [1](data/general-nut-graphs/general07.g6.bef4) |   |
+|  8 |         13 | [1](data/general-nut-graphs/general08.g6.bef2)  |    | [9](data/general-nut-graphs/general08.g6.bef4)  |   |  [3](data/general-nut-graphs/general08.g6.bef6) |
+|  9 |        560 |
+| 10 |      12551 |
+| 11 |    2060490 |
+| 12 |  208147869 |
+
+## Bipartite edge frustration of chemical nut graphs
+
+| n  | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
+| -: | ---------: | ------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: |
+|  9 |          1 |             1 | 
+| 11 |          8 |             8 |
+| 12 |          9 |             4 |         5    |
+| 13 |         27 |
+| 14 |         23 |
+| 15 |        414 |
+| 16 |        389 |
+| 17 |       7941 |
+| 18 |       8009 |
+| 19 |      67970 |
+| 20 |      51837 |
+| 21 |    1326529 |
+| 22 |    1372438 |
+
+
 ## Bipartite edge frustration of nuts among cubic polyhedra
 
 | n  | Cubic polyhedra   | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
@@ -12,7 +42,7 @@
 | 24 |   339722   |       62043   |        848 |            5665 |         29354 |      22042  |    4114  |     20  |          |          |
 | 26 |  2406841   |            4   |             |                |              |         1   |         2 |        1 |          |          |
 | 28 |  17490241   |         316   |             |                |         6  |       73  |      190 |      47  |          |          |
-| 30 |  129664753   |    16892864   |         ??  |                |              |            |           |          |          |          |
+| 30 |  129664753   |    16892864   |     37883 |   331689 |        3211580  |    6531474 |   5709061  |  1037292 |  33885  |          |
 | 32 |  977526957   |       3676   |             |                |         57  |       459 |       1305  |    1430 |     417 |       8 |
 | 34 |  7475907149  |     447790   |          19  |           86  |        3384 |     29611 |   136594 |  205136 |  70499 |    2461 |
 
