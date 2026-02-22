@@ -6,7 +6,7 @@
 ## Bipartite edge frustration of general nut graphs
 
 We obtained general nut graphs on orders up to 12 from [https://houseofgraphs.org/meta-directory/nut](https://houseofgraphs.org/meta-directory/nut) 
-and computed their bipartite edge frustration using the [https://houseofgraphs.org/meta-directory/nut](./src/frustration.cpp) program.
+and computed their bipartite edge frustration using the [frustration.cpp](./src/frustration.cpp) program.
 
 | n  | Nut graphs | $\varphi = 2$                                     | $\varphi = 3$                                      | $\varphi = 4$                                       | $\varphi = 5$                                       | $\varphi = 6$                                       | $\varphi = 7$                                        | $\varphi = 8$                                        | $\varphi = 9$                                        | $\varphi = 10$                                        | $\varphi = 11$                                        | $\varphi = 12$                                        | $\varphi = 13$                                       | $\varphi = 14$                                       | $\varphi = 15$                                      | $\varphi = 16$                                       | $\varphi = 17$                                      | $\varphi = 18$                                     | $\varphi = 19$                                    | $\varphi = 20$                                    | $\varphi = 21$                                  | $\varphi = 22$                                  | $\varphi = 23$                                  | $\varphi = 24$                                  |
 | -: | ---------: | ------------------------------------------------: | -------------------------------------------------: | --------------------------------------------------: | --------------------------------------------------: | --------------------------------------------------: | ---------------------------------------------------: | ---------------------------------------------------: | ---------------------------------------------------: | ----------------------------------------------------: | ----------------------------------------------------: | ----------------------------------------------------: | ---------------------------------------------------: | ---------------------------------------------------: | --------------------------------------------------: | ---------------------------------------------------: | --------------------------------------------------: | -------------------------------------------------: | ------------------------------------------------: | ------------------------------------------------: | ----------------------------------------------: | ----------------------------------------------: | ----------------------------------------------: | ----------------------------------------------: |
@@ -19,24 +19,26 @@ and computed their bipartite edge frustration using the [https://houseofgraphs.o
 
 ## Bipartite edge frustration of chemical nut graphs
 
-| n  | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
-| -: | ---------: | ------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: |
-|  9 |          1 |             1 | 
-| 11 |          8 |             8 |
-| 12 |          9 |             4 |         5    |
-| 13 |         27 |
-| 14 |         23 |
-| 15 |        414 |
-| 16 |        389 |
-| 17 |       7941 |
-| 18 |       8009 |
+We obtained chemical nut graphs on orders up to 22 from [https://houseofgraphs.org/meta-directory/nut](https://houseofgraphs.org/meta-directory/nut) 
+and computed their bipartite edge frustration using the [frustration.cpp](./src/frustration.cpp) program.
+
+| n  | Nut graphs | $\varphi = 2$                                       | $\varphi = 3$                                       | $\varphi = 4$                                       | $\varphi = 5$                                      | $\varphi = 6$                                    | $\varphi = 7$ | $\varphi = 8$ | $\varphi = 9$ |
+| -: | ---------: | --------------------------------------------------: | --------------------------------------------------: | --------------------------------------------------: | -------------------------------------------------: | -----------------------------------------------: | -------: | -------: | -------: |
+|  9 |          1 |    [1](data/chemical-nut-graphs/chemical09.g6.bef2) |                                                     |                                                     |                                                    |                                                  |
+| 11 |          8 |    [8](data/chemical-nut-graphs/chemical11.g6.bef2) |                                                     |                                                     |                                                    |                                                  |
+| 12 |          9 |    [4](data/chemical-nut-graphs/chemical12.g6.bef2) |    [5](data/chemical-nut-graphs/chemical12.g6.bef3) |                                                     |                                                    |                                                  |
+| 13 |         27 |   [18](data/chemical-nut-graphs/chemical13.g6.bef2) |    [9](data/chemical-nut-graphs/chemical13.g6.bef3) |                                                     |                                                    |                                                  |
+| 14 |         23 |    [7](data/chemical-nut-graphs/chemical14.g6.bef2) |    [9](data/chemical-nut-graphs/chemical14.g6.bef3) |    [7](data/chemical-nut-graphs/chemical14.g6.bef4) |                                                    |                                                  |
+| 15 |        414 |  [283](data/chemical-nut-graphs/chemical15.g6.bef2) |  [113](data/chemical-nut-graphs/chemical15.g6.bef3) |   [18](data/chemical-nut-graphs/chemical15.g6.bef4) |                                                    |                                                  |
+| 16 |        389 |  [124](data/chemical-nut-graphs/chemical16.g6.bef2) |  [213](data/chemical-nut-graphs/chemical16.g6.bef3) |   [52](data/chemical-nut-graphs/chemical16.g6.bef4) |                                                    |                                                  |
+| 17 |       7941 | [3520](data/chemical-nut-graphs/chemical17.g6.bef2) | [3529](data/chemical-nut-graphs/chemical17.g6.bef3) |  [880](data/chemical-nut-graphs/chemical17.g6.bef4) |  [12](data/chemical-nut-graphs/chemical17.g6.bef5) |                                                  |
+| 18 |       8009 | [1369](data/chemical-nut-graphs/chemical18.g6.bef2) | [3414](data/chemical-nut-graphs/chemical18.g6.bef3) | [3076](data/chemical-nut-graphs/chemical18.g6.bef4) | [147](data/chemical-nut-graphs/chemical18.g6.bef5) | [3](data/chemical-nut-graphs/chemical18.g6.bef6) |
 | 19 |      67970 |
 | 20 |      51837 |
 | 21 |    1326529 |
 | 22 |    1372438 |
 
-
-## Bipartite edge frustration of nuts among cubic polyhedra
+## Bipartite edge frustration of nut graphs among cubic polyhedra
 
 | n  | Cubic polyhedra   | Nut graphs | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |  $\varphi = 6$ |  $\varphi = 7$ |  $\varphi = 8$ |  $\varphi = 9$ |
 | -: | ---------: | --------------: | ----------: | -------------: | -----------: | ---------: | -------: | -------: | -------: | -------: |
