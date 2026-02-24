@@ -84,19 +84,19 @@ and computed their bipartite edge frustration using the [planar_frustration_grap
 
 ## Bipartite edge frustration of chemical graphs
 
-| n  | Chemical   | $\varphi = 0$ | $\varphi = 1$ | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |
-| -: | ---------: | --------------: | ----------: | -------------: | -----------: | ---------: | -------: |
-|  2 | 1          |               1 |             |                 |             |              |       |
-|  3 | 2         |              1 |            1 |                 |              |              |       |
-|  4 | 6         |              3 |            2 |               1  |             |              |       |
-|  5 | 10        |              4 |            6 |                 |              |              |       |
-|  6 | 29        |              12 |           13  |              4 |             |              |       |
-|  7 | 64        |              18 |           37 |               9 |             |              |       |
-|  8 | 194       |              52 |           97 |             45  |             |              |       |
-|  9 | 531       |            101 |           294  |            128 |           8 |              |       |
-| 10 | 1733       |          295 |           859  |             541 |        38   |             |       |
-| 11 |  5524     |           701 |           2724 |            1876 |         223 |             |       |
-| 12 |  19430     |         2074 |           8629 |           7617 |        1085 |         25 |       |
-| 13 |  69322     |         5636 |          28779 |          29003 |       5778 |         126 |       |
-| 14 |  262044   |         17252 |         96814 |          118244 |       28549 |      1185 |        |
-| 15 |  1016740  |        51480 |          337244  |         474185 |      146368 |      7417 |    46 |
+| n  | Chemical   | $\varphi = 0$                                   | $\varphi = 1$ | $\varphi = 2$ | $\varphi = 3$ | $\varphi = 4$ | $\varphi = 5$ |
+| -: | ---------: | ----------------------------------------------: | ----------: | -------------: | -----------: | ---------: | -------: |
+|  2 |          1 |    [1](data/chemical-graphs/chemical02.g6.bef0) |             |                 |             |              |       |
+|  3 |          2 |    [1](data/chemical-graphs/chemical03.g6.bef0) | [1](data/chemical-graphs/chemical03.g6.bef1) |                 |              |              |       |
+|  4 |          6 |    [3](data/chemical-graphs/chemical04.g6.bef0) | [2](data/chemical-graphs/chemical04.g6.bef1) | [1](data/chemical-graphs/chemical04.g6.bef2)  |             |              |       |
+|  5 |         10 |    [4](data/chemical-graphs/chemical05.g6.bef0) | [6](data/chemical-graphs/chemical05.g6.bef1)  |                 |              |              |       |
+|  6 |         29 |   [12](data/chemical-graphs/chemical06.g6.bef0) | [13](data/chemical-graphs/chemical06.g6.bef1) | [4](data/chemical-graphs/chemical06.g6.bef2) |             |              |       |
+|  7 |         64 |   [18](data/chemical-graphs/chemical07.g6.bef0) | [37](data/chemical-graphs/chemical07.g6.bef1) | [9](data/chemical-graphs/chemical07.g6.bef2) |             |              |       |
+|  8 |        194 |   [52](data/chemical-graphs/chemical08.g6.bef0) | [97](data/chemical-graphs/chemical08.g6.bef1) | [45](data/chemical-graphs/chemical08.g6.bef2)  |             |              |       |
+|  9 |        531 |  [101](data/chemical-graphs/chemical09.g6.bef0) | [294](data/chemical-graphs/chemical09.g6.bef1) | [128](data/chemical-graphs/chemical09.g6.bef2) | [8](data/chemical-graphs/chemical09.g6.bef3) |              |       |
+| 10 |       1733 |  [295](data/chemical-graphs/chemical10.g6.bef0) | [859](data/chemical-graphs/chemical10.g6.bef1) | [541](data/chemical-graphs/chemical10.g6.bef2) | [38](data/chemical-graphs/chemical10.g6.bef3) |             |       |
+| 11 |       5524 |  [701](data/chemical-graphs/chemical11.g6.bef0) | [2724](data/chemical-graphs/chemical11.g6.bef1) | [1876](data/chemical-graphs/chemical11.g6.bef2) | [223](data/chemical-graphs/chemical11.g6.bef3) |             |       |
+| 12 |      19430 | [2074](data/chemical-graphs/chemical12.g6.bef0) | [8629](data/chemical-graphs/chemical12.g6.bef1) | [7617](data/chemical-graphs/chemical12.g6.bef2) | [1085](data/chemical-graphs/chemical12.g6.bef3) | [25](data/chemical-graphs/chemical12.g6.bef4) |       |
+| 13 |      69322 |         5636 |          28779 |          29003 |       5778 |         126 |       |
+| 14 |     262044 |         17252 |         96814 |          118244 |       28549 |      1185 |        |
+| 15 |    1016740 |        51480 |          337244  |         474185 |      146368 |      7417 |    46 |
