@@ -3,6 +3,10 @@
 > [!NOTE]  
 > If you are using this software or data, cite the paper XX.
 
+Dependencies
+
+sudo apt install libboost-program-options-dev
+
 ## Bipartite edge frustration of general nut graphs
 
 We obtained general nut graphs on orders up to 12 from [https://houseofgraphs.org/meta-directory/nut](https://houseofgraphs.org/meta-directory/nut) 
@@ -37,6 +41,34 @@ and computed their bipartite edge frustration using the [frustration.cpp](./src/
 | 20 |      51837 |   [8228](data/chemical-nut-graphs/chemical20.g6.bef2) |  [23268](data/chemical-nut-graphs/chemical20.g6.bef3) |  [18367](data/chemical-nut-graphs/chemical20.g6.bef4) |  [1934](data/chemical-nut-graphs/chemical20.g6.bef5) |   [40](data/chemical-nut-graphs/chemical20.g6.bef6) |
 | 21 |    1326529 |  378123                                               |  645929                                               |  287518                                               | [14864](data/chemical-nut-graphs/chemical21.g6.bef5) |   [95](data/chemical-nut-graphs/chemical21.g6.bef6) |
 | 22 |    1372438 |  150695                                               |  562064                                               |  587284                                               | [70974](data/chemical-nut-graphs/chemical22.g6.bef5) | [1421](data/chemical-nut-graphs/chemical22.g6.bef6) |
+
+## Bipartite edge frustration of regular nut graphs
+
+We obtained regular nut graphs from [https://houseofgraphs.org/meta-directory/nut](https://houseofgraphs.org/meta-directory/nut)  and computed their 
+bipartite edge frustration using the [frustration.cpp](./src/frustration.cpp) program.
+
+### Cubic (3-regular) nut graphs
+
+| n  | Nut graphs | $\varphi = 2$                                        | $\varphi = 3$                                         | $\varphi = 4$                                         | $\varphi = 5$                                        | $\varphi = 6$                                      |
+| -: | ---------: | ---------------------------------------------------: | ----------------------------------------------------: | ----------------------------------------------------: | ---------------------------------------------------: | -------------------------------------------------: |
+| 12 |          9 |   [4](data/regular-nut-graphs/regular-d3-12.g6.bef2) |    [5](data/regular-nut-graphs/regular-d3-12.g6.bef3) |                                                       |                                                      |                                                    |
+| 18 |       5541 | [784](data/regular-nut-graphs/regular-d3-18.g6.bef2) | [2064](data/regular-nut-graphs/regular-d3-18.g6.bef3) | [2549](data/regular-nut-graphs/regular-d3-18.g6.bef4) | [141](data/regular-nut-graphs/regular-d3-18.g6.bef5) | [3](data/regular-nut-graphs/regular-d3-18.g6.bef6) |
+| 20 |          5 |                                                      |    [1](data/regular-nut-graphs/regular-d3-20.g6.bef3) |    [4](data/regular-nut-graphs/regular-d3-20.g6.bef4) |                                                      |                                                    |
+| 22 |         71 |                                                      |    [1](data/regular-nut-graphs/regular-d3-22.g6.bef3) |   [39](data/regular-nut-graphs/regular-d3-22.g6.bef4) |  [31](data/regular-nut-graphs/regular-d3-22.g6.bef5) |                                                    |
+| 24 |   13184574 |                                                      |                                                       |                                                       |                                                      |                                                    |
+
+### Quartic (4-regular) nut graphs
+
+| n  | Nut graphs | $\varphi = 2$                                        | $\varphi = 3$                                         |
+| -: | ---------: | ---------------------------------------------------: | ----------------------------------------------------: |
+|  8 |          1 |
+| 10 |         12 |
+| 12 |        269 |
+| 14 |      15633 |
+| 15 |          1 |
+| 16 |    1348719 |
+| 17 |       4221 |
+| 18 |   75138153 |
 
 ## Bipartite edge frustration of nut graphs among cubic polyhedra
 
