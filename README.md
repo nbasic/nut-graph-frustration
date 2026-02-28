@@ -59,16 +59,50 @@ bipartite edge frustration using the [frustration.cpp](./src/frustration.cpp) pr
 
 ### Quartic (4-regular) nut graphs
 
-| n  | Nut graphs | $\varphi = 2$                                        | $\varphi = 3$                                         |
-| -: | ---------: | ---------------------------------------------------: | ----------------------------------------------------: |
-|  8 |          1 |
-| 10 |         12 |
-| 12 |        269 |
-| 14 |      15633 |
-| 15 |          1 |
-| 16 |    1348719 |
-| 17 |       4221 |
+| n  | Nut graphs | $\varphi = 2$                                         | $\varphi = 4$                                           | $\varphi = 6$                                           | $\varphi = 8$                                           | $\varphi = 10$                                       | $\varphi = 12$                                       |
+| -: | ---------: | ----------------------------------------------------: | ------------------------------------------------------: | ------------------------------------------------------: | ------------------------------------------------------: | ---------------------------------------------------: | ---------------------------------------------------: |
+|  8 |          1 |                                                       |      [1](data/regular-nut-graphs/regular-d4-08.g6.bef4) |                                                         |                                                         |                                                      |                                                      |
+| 10 |         12 |    [1](data/regular-nut-graphs/regular-d4-10.g6.bef2) |      [7](data/regular-nut-graphs/regular-d4-10.g6.bef4) |      [4](data/regular-nut-graphs/regular-d4-10.g6.bef6) |                                                         |                                                      |                                                      |
+| 12 |        269 |   [11](data/regular-nut-graphs/regular-d4-12.g6.bef2) |    [148](data/regular-nut-graphs/regular-d4-12.g6.bef4) |    [110](data/regular-nut-graphs/regular-d4-12.g6.bef6) |                                                         |                                                      |                                                      |
+| 14 |      15633 |   [81](data/regular-nut-graphs/regular-d4-14.g6.bef2) |   [3992](data/regular-nut-graphs/regular-d4-14.g6.bef4) |  [11257](data/regular-nut-graphs/regular-d4-14.g6.bef6) |    [303](data/regular-nut-graphs/regular-d4-14.g6.bef8) |                                                      |                                                      |
+| 15 |          1 |                                                       |                                                         |      [1](data/regular-nut-graphs/regular-d4-15.g6.bef6) |                                                         |                                                      |                                                      |
+| 16 |    1348719 | [1460](data/regular-nut-graphs/regular-d4-16.g6.bef2) | [146103](data/regular-nut-graphs/regular-d4-16.g6.bef4) | 1009749                                                 | [191326](data/regular-nut-graphs/regular-d4-16.g6.bef8) | [81](data/regular-nut-graphs/regular-d4-16.g6.bef10) |                                                      |
+| 17 |       4221 |                                                       |    [155](data/regular-nut-graphs/regular-d4-17.g6.bef4) |   [2413](data/regular-nut-graphs/regular-d4-17.g6.bef6) |   [1645](data/regular-nut-graphs/regular-d4-17.g6.bef8) |  [8](data/regular-nut-graphs/regular-d4-17.g6.bef10) |                                                      |
 | 18 |   75138153 |
+
+### Quintic (5-regular) nut graphs
+
+| n  | Nut graphs |
+| -: | ---------: |
+| 10 |          9 |
+| 12 |          4 |
+| 14 |         25 |
+| 16 |      13530 |
+| 18 |  665456900 |
+
+### Sextic (6-regular) nut graphs
+
+| n  | Nut graphs |
+| -: | ---------: |
+| 12 |       1964 |
+| 13 |         79 |
+| 14 |       1872 |
+| 15 |  153665680 |
+
+### Septic (7-regular) nut graphs
+
+| n  | Nut graphs |
+| -: | ---------: |
+| 12 |          3 |
+| 14 |    5168453 |
+
+### Octic (8-regular) nut graphs
+
+| n  | Nut graphs |
+| -: | ---------: |
+| 12 |         24 |
+| 14 |     424088 |
+| 15 |     430798 |
 
 ## Bipartite edge frustration of nut graphs among cubic polyhedra
 
