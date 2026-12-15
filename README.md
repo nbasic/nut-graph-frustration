@@ -1,7 +1,7 @@
 # Bipartite edge frustration of nut graphs
 
 > [!NOTE]  
-> If you are using this software or data, cite the paper N. Bašić, P. W. Fowler, Bipartite edge frustration of nut graphs: proofs and constructions, [https://doi.org/10.48550/arXiv.2610.15679](arXiv:2610.15679).
+> If you are using this software or data, cite the paper N. Bašić, P. W. Fowler, Bipartite edge frustration of nut graphs: proofs and constructions, [arXiv:2610.15679](https://doi.org/10.48550/arXiv.2610.15679).
 
 Dependencies
 
